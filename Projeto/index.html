@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Corrida Guarulhos: rotas de treino, calendário de provas e inscrição no clube de corredores da região.">
+<title>Início | Corrida Guarulhos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&amp;family=Open+Sans:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="estilos/estilo.css">
+<script src="scripts/principal.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header>
+<a class="logo" href="index.html"><img src="imagens/logo.svg" alt="" width="40" height="40"><span>Corrida Guarulhos</span></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="navegacao" aria-label="Abrir menu">&#9776;</button>
+<nav id="navegacao" aria-label="Principal"><a href="index.html" aria-current="page">Início</a><a href="rotas.html">Rotas</a><a href="provas.html">Provas</a><a href="inscricao.html">Inscrição</a></nav>
+</header>
+<main id="conteudo">
+<section class="hero">
+<img src="imagens/hero.svg" alt="Corredor correndo em uma pista ao nascer do sol" width="640" height="360">
+<div>
+<h1>Corra com a gente em Guarulhos</h1>
+<p>Rotas de treino, calendário de provas e um clube de corredores para você começar hoje.</p>
+<a class="botao" href="inscricao.html">Quero participar</a>
+</div>
+</section>
+<section>
+<h2>Rotas de treino</h2>
+<div id="rotas" class="cartoes" data-limite="3"></div>
+<p><a href="rotas.html">Ver todas as rotas</a></p>
+</section>
+<section>
+<h2>Calendário de provas</h2>
+<div id="eventos" class="cartoes" data-limite="3"></div>
+<p><a href="provas.html">Ver o calendário completo</a></p>
+</section>
+<section class="chamada">
+<h2>Faça parte do clube</h2>
+<p>Preencha o formulário de inscrição e receba o contato do clube sobre os próximos treinos.</p>
+<a class="botao" href="inscricao.html">Ir para a inscrição</a>
+</section>
+</main>
+<footer>
+<p>&copy; <span id="ano"></span> Corrida Guarulhos. Diego Celestino Souza Ramos. Última modificação: <span id="modificacao"></span></p>
+<a href="referencias.html">Referências</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Calendário de treinos coletivos e provas do clube Corrida Guarulhos.">
+<title>Provas | Corrida Guarulhos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&amp;family=Open+Sans:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="estilos/estilo.css">
+<script src="scripts/principal.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header>
+<a class="logo" href="index.html"><img src="imagens/logo.svg" alt="" width="40" height="40"><span>Corrida Guarulhos</span></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="navegacao" aria-label="Abrir menu">&#9776;</button>
+<nav id="navegacao" aria-label="Principal"><a href="index.html">Início</a><a href="rotas.html">Rotas</a><a href="provas.html" aria-current="page">Provas</a><a href="inscricao.html">Inscrição</a></nav>
+</header>
+<main id="conteudo">
+<h1>Calendário de provas e treinos</h1>
+<p>Treinos coletivos e provas organizados pelo clube. Para provas oficiais da cidade, consulte o site de cada organizador.</p>
+<div class="filtros" data-alvo="eventos" role="group" aria-label="Filtrar eventos por tipo">
+<button type="button" data-categoria="todos" aria-pressed="true">Todos</button>
+<button type="button" data-categoria="treino" aria-pressed="false">Treinos</button>
+<button type="button" data-categoria="prova" aria-pressed="false">Provas</button>
+</div>
+<div id="eventos" class="cartoes"></div>
+</main>
+<footer>
+<p>&copy; <span id="ano"></span> Corrida Guarulhos. Diego Celestino Souza Ramos. Última modificação: <span id="modificacao"></span></p>
+<a href="referencias.html">Referências</a>
+</footer>
+</body>
+</html>
